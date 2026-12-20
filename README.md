@@ -1,6 +1,6 @@
 # Exploratory Data Analysis (EDA) on Hotel Booking Demand
 
-An end-to-end data analysis project covering data preparation, exploratory data analysis (EDA), data visualization, and an interactive Streamlit dashboard for the **Hotel Booking Demand** dataset.
+An end-to-end data analysis project covering data preparation, exploratory data analysis (EDA), data visualization, and an interactive Streamlit dashboard for the **Hotel Booking Demand** dataset (https://www.kaggle.com/datasets/jessemostipak/hotel-booking-demand).
 
 ## Project Overview
 This project examines booking behavior across **City Hotel** and **Resort Hotel** properties to support operational and revenue decision-making—focusing on cancellation risk (Q1) and monthly seasonality alongside median pricing (Q2). Machine learning is intentionally not applied so that decisions remain transparent and auditable from `df_clean`.
