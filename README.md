@@ -19,3 +19,14 @@ This project examines booking behavior across **City Hotel** and **Resort Hotel*
 - `dashboard.py` — Streamlit dashboard displaying key KPIs, Q1/Q2 charts, and insights
 - `requirements.txt` — Python dependencies required to run the notebook and dashboard
 - `README.md` — Project documentation
+
+## How to Run
+1. Clone or download the repo: git clone [https://github.com/Hexxennacht/eda-hotel-booking.git](https://github.com/Hexxennacht/eda-hotel-booking.git) && cd eda-hotel-booking
+2. Install dependencies: pip install -r requirements.txt
+3. Run notebook: open notebook.ipynb in Colab / Jupyter / VS Code, load hotel_bookings.csv, and run all cells.
+4. Run dashboard: streamlit run dashboard.py
+5. Open http://localhost:8501 in your browser.
+
+## Key Insights
+- Q1: City Hotel cancellation rate is higher (30.04%) than Resort Hotel (23.48%).
+- Q2: Booking volume peaks in August (11,257; median ADR 140.00) and is lowest in January (4,693; median ADR 70.00).
